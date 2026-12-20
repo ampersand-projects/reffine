@@ -372,7 +372,7 @@ CodeSeg IRPrinter2::visit(Func& fn)
 string IRPrinter2::Build(Expr expr)
 {
     IRPrinter2 printer2(make_unique<IREmitterCtx>());
-    return printer2.eval(expr)->to_string(-1);
+    return printer2.eval(expr)->to_string(0);
 }
 
 string IRPrinter2::Build(llvm::Module& llmod)

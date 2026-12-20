@@ -256,5 +256,5 @@ string CEmitter::Build(Expr expr)
     CEmitter cemitter(make_unique<IREmitterCtx>());
     auto code = make_shared<LineSeg>();
     code->emit(cemitter._header, cemitter.eval(expr));
-    return code->to_string(-1);
+    return code->to_string(0);
 }
